@@ -22,5 +22,5 @@ test -n "$cp"
 cp="$cp:$nf/neoforge-$v-universal.jar:libraries/net/neoforged/minecraft-server-patched/$v/minecraft-server-patched-$v.jar:$tmp/*"
 javac --release 25 -encoding UTF-8 -proc:none -cp "$cp" -d "$tmp/classes" "$src"/src/*.java "$src"/src/*/*.java
 jar cf "$tmp/solarbridge.jar" -C "$tmp/classes" . -C "$src/resources" .
-mv "$tmp/solarbridge.jar" "$build/solarbridge-26.3-0.1.0.jar"
-sha256sum "$build/solarbridge-26.3-0.1.0.jar"
+mv "$tmp/solarbridge.jar" "$build/solarbridge-26.3-0.1.1.jar"
+sha256sum "$build/solarbridge-26.3-0.1.1.jar"

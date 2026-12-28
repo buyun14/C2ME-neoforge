@@ -1,4 +1,4 @@
-# SolarBridge 0.1.0
+# SolarBridge 0.1.1
 
 Experimental dedicated server add-on for [C2ME NeoForge #114](https://github.com/RelativityMC/C2ME-neoforge/issues/114). This branch keeps stock C2ME installed. The add-on builds independently of Gradle and the Fabric patch stack.
 
@@ -10,13 +10,15 @@ Tested on Linux with JDK 25, Minecraft 26.3, NeoForge 26.3.0.119, C2ME 0.4.2-alp
 bash server-compat/build.sh "$SERVER" "$C2ME_JAR" "$UNBOUND_JAR"
 ```
 
-Back up the world and first test a disposable copy with your complete mod list. With the server stopped, add only `server-compat/build/solarbridge-26.3-0.1.0.jar` to mods alongside the original jars. Set one JVM option before the launcher arguments.
+Back up the world and first test a disposable copy with your complete mod list. With the server stopped, add only `server-compat/build/solarbridge-26.3-0.1.1.jar` to mods alongside the original jars. Set one JVM option before the launcher arguments.
 
 * `-Dsolarbridge.mode=audit` (default) counts candidates and saves as usual.
 * `-Dsolarbridge.mode=skip` skips eligible saves. Existing files are never pruned.
 * `-Dsolarbridge.mode=off` disables registration. Remove the jar while stopped to remove the mixins.
 
 Check SolarBridge at startup and the eligible, skipped and faulted counters at clean shutdown. Counts are unload decisions, including repeated generation. They are not unique disk slots. A policy exception disables further decisions. Mixin targets are version-specific and a mismatch may prevent startup. Remove the add-on before upgrades. Removing it restores normal future writes. Skipped intermediates may regenerate at a CPU cost.
+
+Version 0.1.1 also accepts Unbound through 0.19.0. The persistence results below are for 0.18.4. Keep audit mode on newer versions until separately verified.
 
 ## Boundary
 

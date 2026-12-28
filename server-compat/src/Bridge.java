@@ -23,7 +23,7 @@ public final class Bridge {
     public Bridge() {
         boolean active = "skip".equals(MODE) || "audit".equals(MODE);
         if (active) UnloadPolicy.register("unbound:solar_system", new SolarPolicy());
-        LOG.info("SolarBridge 0.1.0 mode={}", active ? MODE : "off");
+        LOG.info("SolarBridge 0.1.1 mode={}", active ? MODE : "off");
         NeoForge.EVENT_BUS.addListener(this::stopped);
     }
 

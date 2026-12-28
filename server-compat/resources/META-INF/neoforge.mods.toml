@@ -3,7 +3,7 @@ loaderVersion="[1,)"
 license="MIT"
 [[mods]]
 modId="solarbridge"
-version="0.1.0"
+version="0.1.1"
 displayName="SolarBridge"
 authors="buyun14"
 description="Server-side C2ME unload policy for newly generated Unbound solar protochunks."
@@ -24,7 +24,7 @@ side="SERVER"
 [[dependencies.solarbridge]]
 modId="unbound"
 type="required"
-versionRange="[0.18.4]"
+versionRange="[0.18.4,0.19.0]"
 ordering="AFTER"
 side="SERVER"
 [[dependencies.solarbridge]]
