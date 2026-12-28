@@ -1,3 +1,5 @@
+> Server fork: [SolarBridge for Unbound on NeoForge 26.3](server-compat/README.md)
+
 <img width="200" src="https://github.com/RelativityMC/C2ME-fabric/raw/ver/1.17/src/main/resources/assets/c2me/icon.png" alt="C2ME icon" align="right">
 <div align="left">
 <h1>C^2M-Engine</h1>
