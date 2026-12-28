@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.buyun.chunkbridge.mixin",
+  "server": ["MapAccess", "ProtoOrigin", "UnloadHook"],
+  "injectors": { "defaultRequire": 1 }
+}
